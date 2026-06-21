@@ -1,10 +1,10 @@
-# NSBE Member Directory API
+# Chapter Member Directory API
 
 A REST API for managing chapter members built with Node.js and Express. 
 
 ## What It Does
 
-- Add, view, update, and delete NSBE chapter members
+- Add, view, update, and delete  chapter members
 - Track member info: name, email, major, role, and points
 - Data persists to a local JSON file between server restarts
 - Input validation with proper HTTP error codes
@@ -77,7 +77,7 @@ Content-Type: application/json
 ## Project Structure
 
 ```
-nsbe-member-api/
+Project1API/
   server.js     # entry point, Express setup
   router.js     # all 5 routes
   store.js      # reads/writes members.json
